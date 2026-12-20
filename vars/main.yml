@@ -4,8 +4,11 @@
 # The pre-2016 oracle_vbox.asc key fails import under RHEL9/10's stricter
 # gpg policy ("No binding signature") - the 2016 key alone has covered every
 # supported release since VirtualBox 6.1.44/7.0.8.
+# The key is fetched from download.virtualbox.org, the host that serves the
+# packages, not from www.virtualbox.org/download/: since 2026-11 www answers
+# GitHub-hosted runners with 410 Gone. Both serve the same file.
 virtualbox_keys:
-  - https://www.virtualbox.org/download/oracle_vbox_2016.asc
+  - https://download.virtualbox.org/virtualbox/debian/oracle_vbox_2016.asc
 
 # Fingerprint of oracle_vbox_2016.asc, as published by Oracle on
 # https://www.virtualbox.org/wiki/Linux_Downloads. Every key in virtualbox_keys
